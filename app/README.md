@@ -9,7 +9,17 @@
 - **Who it's for:** anyone curious about crypto trading who wants to practise first, learn the buttons, and build confidence before ever touching real money
 - **Honest promise:** demo only. No real money, no real trading, no guaranteed returns, not financial advice. If you love it, share it — and watch this space for the full Xgo app.
 
+**Version v11.0 — Modern 2026 exchange upgrade (13 Dec 2026): scrolling market ticker tape under the header (demo prices, tap a coin to trade it), Home market-overview card (advancers vs decliners, demo 24h volume, best/worst coin, demo sentiment bar), Markets sorting (24h %, price, name A–Z, volume) and Gainers / Losers / All filters, 5M chart range, volume bars under the chart, a live on-screen Demo Log panel (timestamped demo trades, price moves, alerts and market events, clearly labelled simulated), cleaner modern spacing and typography (rounder cards, tighter header). Home dashboard, Portfolio, Desktop layout, MA (20), light mode, neat SVG icons all kept. Demo only — A$10,000 virtual funds, no real money.**
+
+**Version v10.2 — Trade Up / Trade Down buttons smaller again (13 Dec 2026): Trade Up/Down buttons reduced from 48px tall / 16px text / 16px chevrons to 36px tall / 14px text / 14px chevrons with tighter padding (6px 10px), tighter gap (4px) and slimmer corners — still tappable on phone, but much neater. Applies to all 6 Trade Up/Down buttons (Trade, Home and Desktop). v10.1, v10.0 Portfolio, alerts, desktop layout, v3.1 Home, v2.9 icons all kept. Demo only — A$10,000 virtual funds, no real money.**
+
 **Version v10.0 — Multi-coin Portfolio view, alert notifications, desktop layout, faster ticking (13 Dec 2026): proper Portfolio tab — every coin held with qty, average buy price, current price, value, P/L $ and P/L %, total return vs cost, sortable by value / P/L $ / P/L % / name / qty; price alerts now notify in-app with a banner + sound + vibration (sound on/off saved on the phone, Test alert sound button, notification log with a red badge count on the Alerts tab, Clear notifications); desktop layout on wide screens (≥1024px) — left sidebar nav, Home in two columns, and a Desktop tab with a three-column view (portfolio left, chart + quick trade centre, order book + top movers + markets right), while phones stay single-column; faster feel — heavy lists (Markets, Wallet, Reports, AI, Portfolio, Desktop) now re-render every 5 seconds instead of every 1-second tick, prices still tick every second. v3.1 Home dashboard, MA (20), saved layouts, light mode, v2.9 icons and v2.8 clean-up all kept. Demo only — A$10,000 virtual funds, no real money. Tested 38/38, 0 JS errors.**
+
+- **v11.0 (13 Dec 2026)** — Modern 2026 exchange upgrade: market ticker tape, Home market-overview card, Markets sort/filter, 5M chart range, volume bars, live on-screen Demo Log panel, cleaner modern spacing. Demo only — A$10,000 virtual funds, no real money.
+
+- **v10.2 (13 Dec 2026)** — Trade Up/Down buttons smaller again (36px, 14px text, 14px chevrons). Demo only — A$10,000 virtual funds, no real money.
+
+- **v10.1 (13 Dec 2026)** — Smaller Trade Up/Down buttons (48px, 16px chevrons). Demo only — A$10,000 virtual funds, no real money.
 
 - **v10.0 (13 Dec 2026)** — Portfolio view, alert notifications, desktop layout, tick throttle. Tested 38/38, 0 JS errors. Demo only — A$10,000 virtual funds, no real money.
 
