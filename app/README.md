@@ -1,6 +1,21 @@
 # Xgo Exchange — Demo App
 
-**Version v2.2 — New blue 3D X logo + ad poster (11 Dec 2026).**
+## Try it free in 30 seconds — no sign-up, no real money
+
+**Want to see what trading feels like, without risking a cent?** Open the live demo, get A$10,000 in virtual funds, and place your first demo trade in under a minute. No account, no card, no KYC — just tap Trade Up or Trade Down and watch your demo portfolio move.
+
+- **Try it now:** https://mrj101-dotcom.github.io/Xgo-Exchange-Demo/
+- **What you get:** 32 AU spot pairs + 6 commodities in AUD, a live-style chart, order book, watchlist, top movers, AI signals, automated demo bots and backtesting — all with virtual funds
+- **Who it's for:** anyone curious about crypto trading who wants to practise first, learn the buttons, and build confidence before ever touching real money
+- **Honest promise:** demo only. No real money, no real trading, no guaranteed returns, not financial advice. If you love it, share it — and watch this space for the full Xgo app.
+
+**Version v2.7 — Info tab up top (footer text moved there, v2.6) + realistic demo market: smoother price ticks, 24h High/Low/Volume, 8-level order book with depth bars and spread, simulated recent market trades feed, mini sparklines on market rows, price flash (13 Dec 2026).**
+
+- **v2.7 (13 Dec 2026)** — Info tab at the top (v2.6: footer writing moved into a scrollable Info tab, bottom nav clean); v2.7 realism: smoother simulated ticks (max 0.15% per tick), 24h High/Low/Volume strip, 8-ask/8-bid order book with depth bars and spread, simulated recent market trades feed, mini sparklines on market rows, green/red price flash. Demo only — A$10,000 virtual funds, no real money; CoinGecko-unavailable demo-price note kept.
+- **v2.7 polish pass (13 Dec 2026, version unchanged)** — CSS-only polish, no new features, no trading-logic changes: header now wraps so the demo balance drops to its own line instead of being cut off on phone width, bottom-nav labels shrink to 9px on narrow screens, quick-amount buttons reflowed to an even 3-column grid, 24h stats cells can no longer overflow, market/feed rows wrap cleanly, quick-action tiles and Trade Up/Down buttons tightened on small screens. Tested 27/27, 0 JS errors.
+- **v2.4 (13 Dec 2026)** — version bump v2.3 → v2.4; footer now shows the new live demo URL https://mrj101-dotcom.github.io/Xgo-Exchange-Demo/ . No trading, pricing or demo-balance changes; `localStorage` keys unchanged so the demo balance carries over.
+- **v2.3 (13 Dec 2026)** — Watchlist in Markets, Portfolio target in Wallet (default A$11,000 demo goal), Compare coins in Markets.
+- **v2.2 (11 Dec 2026)** — New blue 3D X logo + ad poster.
 
 > **Renamed 11 Dec 2026:** formerly **Garland Exchange**, renamed to **Xgo Exchange** at Joel's request. Demo only, not a licensed exchange. Name availability / ASIC / trademark check still needed before any real launch — no real money, no real trading, no KYC or custody.
 
@@ -13,7 +28,7 @@ Phone-first Progressive Web App version of the Xgo Exchange demo (formerly Garla
 - A$5,000,000 daily demo withdrawal / deposit limit (demo only — the starting balance is still A$10,000 virtual)
 - 32 AU spot pairs + 6 commodities, AUD only — **not** 350+ crypto, **not** USD/EUR/25+ currencies, **not** real trading
 
-## Full specs — v2.2 (everything we've talked about)
+## Full specs — v2.4 (everything we've talked about)
 
 - **Buy & Sell hero** — big "BUY & SELL" heading on a blue gradient, with a phone-mockup demo chart inside the app. Honest wording: "Buy & sell demo crypto in AUD. 32 AU spot pairs + commodities — demo only." No 350+ / USD / EUR claims.
 - **Simple / Expert mode** — Simple (default): big ▲ Trade Up / ▼ Trade Down, amount, price, P/L, Close. Expert: full pro layout — charts, Buy/Sell form, Market/Limit demo orders, order-book depth, Short/Long, Pool, Commodities.
@@ -50,7 +65,7 @@ Trade has a **Short-term / Long-term** toggle at the top, and the choice is carr
 
 ## Install on Joel's Galaxy A17 (Android / Chrome)
 
-1. Open the app URL in Chrome (once it is hosted, e.g. GitHub Pages at `…/Garland-Exchange-Demo/app/` — or serve this folder locally: `python3 -m http.server` in `app/` and open `http://localhost:8000/` on the phone).
+1. Open the app URL in Chrome (once it is hosted, e.g. GitHub Pages at `…/Xgo-Exchange-Demo/` — or serve this folder locally: `python3 -m http.server` in `app/` and open `http://localhost:8000/` on the phone).
 2. Tap **＋ Install app** in the app header if it appears, or Chrome menu (⋮) → **Add to Home screen** / **Install app**.
 3. The Xgo icon appears on the home screen and opens full-screen, like a real app. It needs HTTPS (or localhost) to install — a plain `file://` open will not offer install.
 
@@ -58,11 +73,11 @@ Note: the app must be served over HTTP(S) for the service worker and install pro
 
 ## Seeing an old version? (cache fix, v1.3+)
 
-The old service worker (v1) cached the app shell, so an installed / previously-opened copy kept showing the old version. v1.3+ fixes this: the service worker always fetches `index.html` from the network first, falling back to cache only when offline. If you still see an old version (no "v2.2" tag in the header, no Buy & Sell hero):
+The old service worker (v1) cached the app shell, so an installed / previously-opened copy kept showing the old version. v1.3+ fixes this: the service worker always fetches `index.html` from the network first, falling back to cache only when offline. If you still see an old version (no "v2.4" tag in the header, no Buy & Sell hero):
 
 1. In the app, tap **Check for update** in the footer, then reload.
 2. Or close the app fully (swipe it away from recent apps) and reopen it from the link — use the `?v=1.8` link to force a fresh copy.
 3. Or, in Chrome: ⋮ → Settings → Site settings → clear the site data for the app link, then reopen it.
 4. If it was added to the Home screen before v1.3, remove the old Home-screen icon and re-add it from the live link — that clears the old cached shell.
 
-The live link is https://mrj101-dotcom.github.io/Garland-Exchange-Demo/app/ — the version tag in the header/footer tells you at a glance which version you are on.
+The live link is https://mrj101-dotcom.github.io/Xgo-Exchange-Demo/ — the version tag in the header/footer tells you at a glance which version you are on.
