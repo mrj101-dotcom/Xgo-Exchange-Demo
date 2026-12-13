@@ -1,8 +1,22 @@
-# Garland Exchange — Aussie Demo Crypto Exchange Template
+# Xgo Exchange — Aussie Demo Crypto Exchange Template
+
+**Current app version: v1000.0 (13 Dec 2026)** — weekly demo summary panel on Home, MA (50) + chart crosshair and gridlines, Markets 7d % sort + Held filter, alignment + performance pass. Demo only — A$10,000 virtual funds, no real money, no real trading.
+
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
+## Try it free in 30 seconds — no sign-up, no real money
+
+**Want to see what trading feels like, without risking a cent?** Open the live demo, get A$10,000 in virtual funds, and place your first demo trade in under a minute. No account, no card, no KYC.
+
+- **Try it now:** https://mrj101-dotcom.github.io/Xgo-Exchange-Demo/
+- **What you get:** 32 AU spot pairs + 6 commodities in AUD, live-style chart, order book, watchlist, top movers, AI signals, demo bots and backtesting
+- **For buyers:** a complete, professional-looking exchange front end in a single HTML file — no build step, no server. Open it and trade in five seconds, customise the branding in minutes, then plug in a real backend when you're ready. See Pricing below for the exclusive licence.
+
+> Brand renamed from Garland to **Xgo** on 11 Dec 2026 (formerly Garland Exchange; before that Meridian / Moelzy Exchange). The GitHub repo name is unchanged.
 
 ![Demo only — no real money](https://img.shields.io/badge/demo-only-no%20real%20money-yellow)
 ![Currency](https://img.shields.io/badge/currency-AUD-green)
-![Licence](https://img.shields.io/badge/licence-MIT-blue)
+![Licence](https://img.shields.io/badge/licence-All%20Rights%20Reserved-red)
 
 A Binance-style crypto exchange template, built for Australia. Candlestick charts, a live order book, market & limit orders, portfolio tracking and wallets — in Australian dollars, with Australian-allowed spot pairs only.
 
@@ -13,9 +27,9 @@ A Binance-style crypto exchange template, built for Australia. Candlestick chart
 **US$9,999 one-off (about A$15,000) — Billionaires Club exclusive licence. One buyer only.**
 
 - **One buyer, one sale.** Once sold, this demo is taken off the market — it will not be sold again.
-- **Exclusive licence.** The buyer gets the Garland Exchange demo exclusively, rebranded to their name.
+- **Exclusive licence.** The buyer gets the Xgo Exchange demo exclusively, rebranded to their name.
 - **Custom branding included.** We customise the name, colours and coins for the buyer.
-- **Design plan included.** The buyer also receives the Garland Exchange real-exchange design plan (planning document only — not a licence, and not a promise of a real exchange).
+- **Design plan included.** The buyer also receives the Xgo Exchange real-exchange design plan (planning document only — not a licence, and not a promise of a real exchange).
 - **What this is, honestly:** a front-end demo template only. Live CoinGecko AUD prices, candlestick charts, order book, Quick Trade, alerts, wallets, Earn and Tax & Reports — all with A$10,000 of virtual funds. It has **no backend, no matching engine, no KYC/AML, no custody and no real trading**. A real-money exchange needs licensing, KYC/AML, custody, security audits and ongoing compliance — none of which this template provides, and none of which are included in this price.
 - Enquiries: contact the seller to buy. Payment and delivery are agreed directly with the buyer; no sale is made through this repository alone.
 
@@ -178,10 +192,14 @@ Do **not** present this template as a production exchange. A real-money exchange
 ├── reports.html    # Tax & Reports — ATO-friendly summary + CSV exports
 ├── futures.html    # Futures disabled for Australia — explainer page
 ├── README.md       # This file
-├── LICENSE         # MIT licence
+├── LICENSE         # All Rights Reserved — see LICENSE
 └── .gitignore
 ```
 
 ## Licence
 
-MIT — see `LICENSE`. Copyright (c) 2026 mrj101-dotcom.
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission. See `LICENSE`.
+
+## Contribute
+
+Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
